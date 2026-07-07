@@ -1,4 +1,4 @@
-# Turtle Shell
+# Smart Shell
 
 A custom Unix shell written in C — supports real external command
 execution, pipes, and I/O redirection like a real shell, plus a

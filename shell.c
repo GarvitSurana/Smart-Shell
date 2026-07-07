@@ -20,15 +20,14 @@ void sigint_handler(int sig) {
 
 // Print shell name and decoration
 void print_shell_name(void) {
-    printf("\033[1;32m");  // Green color
-    printf("  _______           _   _      \n");
-    printf(" |__   __|         | | | |     \n");
-    printf("    | |_   _ _ __  | |_| | ___ \n");
-    printf("    | | | | | '__| | __| |/ _ \\\n");
-    printf("    | | |_| | |    | |_| |  __/\n");
-    printf("    |_|\\__,_|_|     \\__|_|\\___|\n");
-    printf("\033[0m");  // Reset color
-    printf("Welcome to Turtle Shell!\n");
+    printf("\033[1;32m"); // Green color
+    printf(" ____                       _     ____  _          _ _ \n");
+    printf("/ ___| _ __ ___   __ _ _ __| |_  / ___|| |__   ___| | |\n");
+    printf("\\___ \\| '_ ` _ \\ / _` | '__| __| \\___ \\| '_ \\ / _ \\ | |\n");
+    printf(" ___) | | | | | | (_| | |  | |_   ___) | | | |  __/ | |\n");
+    printf("|____/|_| |_| |_|\\__,_|_|   \\__| |____/|_| |_|\\___|_|_|\n");
+    printf("\033[0m"); // Reset color
+    printf("Welcome to Smart Shell!\n");
     printf("Type 'custom_help' for available commands.\n\n");
 }
 
