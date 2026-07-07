@@ -1,0 +1,13 @@
+# Compiled objects and binary
+*.o
+custom_shell
+
+# Runtime-generated files
+logs/
+*.log
+
+# Editor/OS junk
+*~
+\#*
+.vscode/
+.DS_Store
